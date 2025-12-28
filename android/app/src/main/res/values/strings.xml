@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Delivery Confirmation</string>
+    <string name="shipment_id_hint">Shipment ID</string>
+    <string name="otp_hint">OTP Code</string>
+    <string name="agent_name_hint">Agent Name</string>
+    <string name="confirm_button">Confirm Delivery</string>
+    <string name="clear_button">Clear</string>
+    <string name="delivery_success">Delivery confirmed successfully!</string>
+    <string name="network_error">Network error. Please check your connection.</string>
+</resources>
